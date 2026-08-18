@@ -82,8 +82,8 @@ console.log('Started server on port', PORT)
 
 I created the folders **Public** and **Views** to store their respective files
 
-![Folderstructure](docs/pictures/Views-and-Public.png)
+![Folderstructure](https:docs\pictures\Views-and-Public.png)
 
 **Views** contains the "Pages" of the server. It has the `Main.handlebars` file which acts as the root of the other pages. 
 
-**Public** contains shared files, such as pictures used by the website and `CSS` & `JSS` files
+**Public** contains shared files, such as pictures used by the website and `CSS` & `JSS` files.
