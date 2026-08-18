@@ -94,7 +94,9 @@ I created the folders **Public** and **Views** to store their respective files
 - This page can be accessed trough http://localhost:8080
 - This page features dynamic content trough variables in `app.js` ("We have Pizza on Wednesday") and ("Welcome to the homepage of our Node.js web server! This page is made by Elias")
 
-App.JS:
+![Picture of Index page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_Index.png?raw=true)
+
+#### App.JS:
 
 ``` JS
 
@@ -116,7 +118,7 @@ app.get('/', (req, res) => { // '/' is Root of page
 
 ```
 
-Index.handlebars:
+#### Index.handlebars:
 
 ``` HTML
 
@@ -131,13 +133,70 @@ We have {{food}} on {{dayName}}. <!-- Data from the food and dayname variables i
 
 ```
 
-
-
-![Picture of Index page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_Index.png?raw=true)
-
 ### About page:
 
 - The about page is similar to the Index page in its contents. It has some dynamic content. ("I belong to: TIVI24B")
 - The about page can be accessed either trough the link on the Index page or trough http://localhost:8080/about
 
 ![Picture of about page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_About.png?raw=true)
+
+## Layouts
+
+The `Views/layouts` folder contains the `main.handlebars` file
+
+- The `main.handlebars` file acts as a "Root" for the other views.
+- The file does not have any content but has the `HTML` `HEAD` of all other views. Any changes made to it will affect the other views.
+- Trough `main.handlebars` you can change the HTML language, charset or link a stylesheet to the other views.
+
+
+``` HTML 
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Node-kertaus</title>
+    <link rel="stylesheet" href="/css/style.css"> <!-- Link to the CSS file -->
+</head>
+<body>
+    {{{body}}} <!-- This is where the data from the body variable is inserted -->
+</body>
+</html>
+
+```
+
+- For example I added an `CSS` style sheet that changes the About and Index pages.
+- The `CSS` file is located in the `Public/CSS` folder.
+
+``` CSS
+
+p, h1, h2, h3, h4 {
+
+    font-family : 'Roboto', sans-serif;
+    
+    color : white;
+
+
+}
+
+a {
+    
+    color : red;
+
+    font-weight : bold;
+}
+
+header, footer, body {
+
+    background-color : rgb(0, 0, 0);
+
+    color : white;
+}
+
+
+```
+
+- The `CSS` file has only small changes to `HTML` elements. I don't know how to alter the Dynamic elements from `APP.JS` yet.
+
+
