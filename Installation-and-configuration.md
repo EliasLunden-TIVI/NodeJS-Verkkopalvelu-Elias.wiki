@@ -82,8 +82,62 @@ console.log('Started server on port', PORT)
 
 I created the folders **Public** and **Views** to store their respective files
 
-![Folderstructure](https:docs\pictures\Views-and-Public.png)
+![Folderstructure](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Views-and-Public.png?raw=true)
 
 **Views** contains the "Pages" of the server. It has the `Main.handlebars` file which acts as the root of the other pages. 
 
 **Public** contains shared files, such as pictures used by the website and `CSS` & `JSS` files.
+
+### Index page:
+
+- The Index page is the "Front page" 
+- This page can be accessed trough http://localhost:8080
+- This page features dynamic content trough variables in `app.js` ("We have Pizza on Wednesday") and ("Welcome to the homepage of our Node.js web server! This page is made by Elias")
+
+App.JS:
+
+``` JS
+
+app.get('/', (req, res) => { // '/' is Root of page
+
+    // Testing data for a template
+    let today = 'Wednesday';
+    let food = 'Pizza';
+
+    let dataToSend = { // These variables are sent to the template / page.
+        'dayName': today,
+        'food': food,
+        'body': "Welcome to the homepage of our Node.js web server! This page is made by Elias"
+    };
+
+    // Render homepage
+    res.render('index', dataToSend); // The template / page is rendered with the variables sent to it.
+});
+
+```
+
+Index.handlebars:
+
+``` HTML
+
+<p>Tästä eteenpäin sivun sisältö on dynaamista. Palvelin luo tiedot ja lähettää ne tälle sivulle. Dynaamista dataa varten sivuille sijoitetaan paikkamerkkejä kaksinkertaisissa aaltosulkeissa. Paikkamerkit ovat JSON-objektien avaimia.
+</p>
+
+We have {{food}} on {{dayName}}. <!-- Data from the food and dayname variables is inserted here -->
+
+<p>Alla on myös toinen testattava muuttuja:</p>
+
+{{{body}}} <!-- Data from the body variable is inserted here -->
+
+```
+
+
+
+![Picture of Index page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_Index.png?raw=true)
+
+### About page:
+
+- The about page is similar to the Index page in its contents. It has some dynamic content. ("I belong to: TIVI24B")
+- The about page can be accessed either trough the link on the Index page or trough http://localhost:8080/about
+
+![Picture of about page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_About.png?raw=true)
