@@ -96,7 +96,7 @@ I created the folders **Public** and **Views** to store their respective files
 
 ![Picture of Index page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Page_Index.png?raw=true)
 
-#### App.JS:
+### App.JS:
 
 ``` JS
 
@@ -118,7 +118,7 @@ app.get('/', (req, res) => { // '/' is Root of page
 
 ```
 
-#### Index.handlebars:
+### Index.handlebars:
 
 ``` HTML
 
@@ -199,4 +199,16 @@ header, footer, body {
 
 - The `CSS` file has only small changes to `HTML` elements. I don't know how to alter the Dynamic elements from `APP.JS` yet.
 
+### Nodemon
+
+- Nodemon is a useful tool that allows the user to quickly preview changes to their `Node.js` project.
+- It can be installed with the following command:
+
+```Powershell
+npm install -g nodemon
+```
+>[!TIP]
+> The `-g` makes the download global, meaning that you dont have to install it seperately for every project.
+
+![Nodemon front page](https://github.com/EliasLunden-TIVI/NodeJS-Verkkopalvelu-Elias/blob/main/docs/pictures/Nodemon-Installation.png?raw=true)
 
