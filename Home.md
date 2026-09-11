@@ -1,20 +1,20 @@
-# Tervetuloa Minun NodeJS verkkopalvelu wikiin!
+# Welcome to my Node.js project wiki!
 
-## Alkutoimet
+## Setup
 
-- Tämä projekti on NodeJS + Nginx verkkopalvelu
+- This project is an online `Node.js` + Nginx web service.
 
-Tähän ympäristöön on asennettu `Node.js`-kehitystyökalut ja ajoymppäristö.
+- This environment has `Node.js` development tools and a runtime environment.
 
-- **Node JS:** [NodeJS-Etusivu](https://nodejs.org/en/download)
+- **Node.js:** [Node.js-home](https://nodejs.org/en/download)
 
 <img width="1920" height="500" alt="NodeJS-Asennus" src="https://github.com/user-attachments/assets/376cecf3-ea52-4c54-bfbd-85ba672f9812" />
 
-Tytökalujen asennus tapahtuu `Powershell`-skriptin avulla. 
+These tools can be downloaded trough a `Powershell` script
 
 
->[!NOTE]
-> Jos koneessa ei ole sallittu skriptien suorittamista, suorita seuraava komento:
+>[!TIP]
+> If your computer permissions block you from running scripts, run the following command in Powershell:
 
 
 
@@ -25,22 +25,22 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned
 ```
 
 
-Projektin luominen:
+### Project creation:
 
-- Avaa projektikansio Visual Studio codessa
-- Avaa konsoli Visual Studion yläpalkista (Kolme pistettä)
-- Kirjoita seuraava komento:
+- Open project folder in Visual studio code
+- Open the terminal / console in Visual studio. It can be found under the three dots menu, near the top of the window.
+- Run the following command in the Visual studio terminal:
 
 ``` powershell
 npm init
 
 ```
 
-- Tämä komento aloittaa Node.JS projektin luonnin.
-- Tämän jälkeen konsoli pyytää sinua täyttämään kenttiä, kuten versiotunnus ja description kentät.
-- Huomioitavimmat ovat  Entrypoint, Lisence ja Type.
+- This command initializes the creation of the `Node.js` project.
+- After running the command you will be prompted to configure the project settings inside the terminal.
+- The most important configuration settings are Entrypoint, Licence, and Type.
 
-Esimerkki lopputulos:
+### Example configuration:
 
 ``` Powershell
 
